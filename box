@@ -1,0 +1,38 @@
+# Sales Data Cleaning Project
+
+## Project Overview
+This project is part of my Week 1 Data Science Internship assignment. The main objective is to collect, understand, and clean a sales dataset using Microsoft Excel.
+
+## Dataset Information
+- Dataset: Sample Superstore Sales
+- Source: Kaggle
+- Rows: 9,994
+- Columns: 21
+- Tool Used: Microsoft Excel
+
+## Data Cleaning Activities
+1. Checked duplicate records.
+2. Checked missing and blank values.
+3. Standardized Order Date and Ship Date formats.
+4. Checked spelling consistency.
+5. Removed unnecessary spaces from product names.
+6. Checked numeric columns for consistent formatting.
+
+## Questions Answered
+1. Which product categories generate the highest sales?
+2. Which regions generate the highest profit?
+3. Which products generate losses?
+4. How do discounts affect profit?
+5. Which shipping mode is most commonly used?
+
+## Tools Used
+- Microsoft Excel
+- Kaggle
+- GitHub
+
+## Project Files
+- Superstore_Cleaned_Final.xlsx
+- Superstore_Data_Cleaning_Report.docx
+
+## Conclusion
+This project helped me understand the importance of data cleaning and preparing data for analysis. I gained practical experience working with Microsoft Excel.
